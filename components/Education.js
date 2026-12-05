@@ -1,8 +1,8 @@
 // components/Education.jsx
 export default function Education() {
   return (
-    <section id="education" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-56 bg-[#1c1917] relative">
-      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-white/5" />
+    <section id="education" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-56 bg-page relative">
+      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-stone-50/5" />
 
       {/* bg: amber radial glow — top-right */}
       <div className="pointer-events-none absolute -top-32 -right-32 w-[600px] h-[600px] rounded-full bg-amber-700/10 blur-[120px]" />
@@ -61,7 +61,7 @@ export default function Education() {
 
       <div data-scroll="up" data-scroll-delay="0.2" className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-stone-800">
         {/* Post Graduate */}
-        <div className="bg-[#1c1917] p-8 relative overflow-hidden hover:bg-[#221e1b] transition-colors duration-300 cursor-default group">
+        <div className="bg-page p-8 relative overflow-hidden hover:bg-surface transition-colors duration-300 cursor-default group">
           {/* faded number */}
           <div className="text-[80px] italic text-stone-800 absolute bottom-[-10px] right-4 leading-none select-none pointer-events-none group-hover:text-stone-700/40 transition-colors duration-300">
             01
@@ -70,7 +70,7 @@ export default function Education() {
           <div className="flex items-center justify-between mb-4">
             <div className="text-[10px] tracking-widest uppercase text-stone-600">May 2022 — Aug 2023</div>
             {/* diploma scroll icon */}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#44403c" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" className="stroke-stone-700" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/>
             </svg>
           </div>
@@ -93,7 +93,7 @@ export default function Education() {
         </div>
 
         {/* Bachelor's */}
-        <div className="bg-[#221e1b] p-8 relative overflow-hidden hover:bg-[#26211d] transition-colors duration-300 cursor-default group">
+        <div className="bg-surface p-8 relative overflow-hidden hover:bg-surface-2 transition-colors duration-300 cursor-default group">
           {/* faded number */}
           <div className="text-[80px] italic text-stone-800 absolute bottom-[-10px] right-4 leading-none select-none pointer-events-none group-hover:text-stone-700/40 transition-colors duration-300">
             02
@@ -102,7 +102,7 @@ export default function Education() {
           <div className="flex items-center justify-between mb-4">
             <div className="text-[10px] tracking-widest uppercase text-stone-600">Aug 2017 — May 2021</div>
             {/* book icon */}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#44403c" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" className="stroke-stone-700" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
             </svg>
           </div>

@@ -23,7 +23,7 @@ export default function Hero() {
       ref={containerRef}
       id="hero"
       style={{ fontFamily: "'Raleway', sans-serif" }}
-      className="relative min-h-screen bg-[#1c1917] overflow-hidden flex flex-col lg:flex-row"
+      className="relative min-h-screen bg-page overflow-hidden flex flex-col lg:flex-row"
     >
       {/* ── Grain overlay ── */}
       <div
@@ -54,12 +54,12 @@ export default function Hero() {
                 fontSize: "9px",
                 letterSpacing: "0.28em",
                 textTransform: "uppercase",
-                color: "rgba(214,190,140,0.4)"
+                color: "rgb(var(--sand) / 0.4)"
               }}
             >
               ©&nbsp;2025
             </span>
-            <span style={{ width: "1px", height: "12px", background: "rgba(214,190,140,0.15)" }} />
+            <span style={{ width: "1px", height: "12px", background: "rgb(var(--sand) / 0.15)" }} />
             <span
               style={{
                 fontFamily: "'Raleway', sans-serif",
@@ -84,7 +84,7 @@ export default function Hero() {
                   fontWeight: 300,
                   lineHeight: 1.04,
                   letterSpacing: "-0.01em",
-                  color: "#e8dfc8"
+                  color: "rgb(var(--cream))"
                 }}
               >
                 Design that
@@ -118,7 +118,7 @@ export default function Hero() {
                   fontWeight: 300,
                   lineHeight: 1.04,
                   letterSpacing: "-0.01em",
-                  color: "#e8dfc8"
+                  color: "rgb(var(--cream))"
                 }}
               >
                 something.
@@ -136,7 +136,7 @@ export default function Hero() {
                 fontSize: "clamp(11px, 1.1vw, 13px)",
                 fontWeight: 300,
                 lineHeight: 1.8,
-                color: "rgba(214,190,140,0.45)",
+                color: "rgb(var(--sand) / 0.45)",
                 maxWidth: "320px",
                 letterSpacing: "0.02em"
               }}
@@ -154,8 +154,8 @@ export default function Hero() {
                 fontSize: "9px",
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
-                background: "#e8dfc8",
-                color: "#1c1917",
+                background: "rgb(var(--cream))",
+                color: "rgb(var(--page))",
                 padding: "13px 28px",
                 display: "inline-flex",
                 alignItems: "center",
@@ -167,7 +167,7 @@ export default function Hero() {
                 e.currentTarget.style.background = "#d97706"
               }}
               onMouseLeave={e => {
-                e.currentTarget.style.background = "#e8dfc8"
+                e.currentTarget.style.background = "rgb(var(--cream))"
               }}
             >
               View work
@@ -181,8 +181,8 @@ export default function Hero() {
                 fontSize: "9px",
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
-                color: "rgba(214,190,140,0.45)",
-                border: "0.5px solid rgba(214,190,140,0.2)",
+                color: "rgb(var(--sand) / 0.45)",
+                border: "0.5px solid rgb(var(--sand) / 0.2)",
                 padding: "13px 28px",
                 display: "inline-flex",
                 alignItems: "center",
@@ -191,12 +191,12 @@ export default function Hero() {
                 transition: "color 0.25s, border-color 0.25s"
               }}
               onMouseEnter={e => {
-                e.currentTarget.style.color = "#e8dfc8"
-                e.currentTarget.style.borderColor = "rgba(214,190,140,0.5)"
+                e.currentTarget.style.color = "rgb(var(--cream))"
+                e.currentTarget.style.borderColor = "rgb(var(--sand) / 0.5)"
               }}
               onMouseLeave={e => {
-                e.currentTarget.style.color = "rgba(214,190,140,0.45)"
-                e.currentTarget.style.borderColor = "rgba(214,190,140,0.2)"
+                e.currentTarget.style.color = "rgb(var(--sand) / 0.45)"
+                e.currentTarget.style.borderColor = "rgb(var(--sand) / 0.2)"
               }}
             >
               Get in touch
@@ -207,14 +207,14 @@ export default function Hero() {
         {/* ── Photo column ── */}
         <div
           className="relative order-1 lg:order-2 h-[100vw] sm:h-[70vw] lg:h-auto lg:w-[52%] xl:w-[48%] shrink-0"
-          style={{ borderLeft: "0.5px solid rgba(214,190,140,0.08)" }}
+          style={{ borderLeft: "0.5px solid rgb(var(--sand) / 0.08)" }}
         >
           {/* Corner marks */}
           {[
-            { top: "16px", left: "16px", borderTop: "0.5px solid rgba(214,190,140,0.35)", borderLeft: "0.5px solid rgba(214,190,140,0.35)" },
-            { top: "16px", right: "16px", borderTop: "0.5px solid rgba(214,190,140,0.35)", borderRight: "0.5px solid rgba(214,190,140,0.35)" },
-            { bottom: "16px", left: "16px", borderBottom: "0.5px solid rgba(214,190,140,0.35)", borderLeft: "0.5px solid rgba(214,190,140,0.35)" },
-            { bottom: "16px", right: "16px", borderBottom: "0.5px solid rgba(214,190,140,0.35)", borderRight: "0.5px solid rgba(214,190,140,0.35)" }
+            { top: "16px", left: "16px", borderTop: "0.5px solid rgb(var(--sand) / 0.35)", borderLeft: "0.5px solid rgb(var(--sand) / 0.35)" },
+            { top: "16px", right: "16px", borderTop: "0.5px solid rgb(var(--sand) / 0.35)", borderRight: "0.5px solid rgb(var(--sand) / 0.35)" },
+            { bottom: "16px", left: "16px", borderBottom: "0.5px solid rgb(var(--sand) / 0.35)", borderLeft: "0.5px solid rgb(var(--sand) / 0.35)" },
+            { bottom: "16px", right: "16px", borderBottom: "0.5px solid rgb(var(--sand) / 0.35)", borderRight: "0.5px solid rgb(var(--sand) / 0.35)" }
           ].map((s, i) => (
             <div key={i} className="pointer-events-none absolute z-20" style={{ ...s, width: "20px", height: "20px" }} />
           ))}
@@ -229,7 +229,7 @@ export default function Hero() {
           {/* Amber bottom fade */}
           <div
             className="absolute bottom-0 left-0 right-0 h-32 pointer-events-none"
-            style={{ background: "linear-gradient(to top, #1c1917 0%, transparent 100%)" }}
+            style={{ background: "linear-gradient(to top, rgb(var(--page)) 0%, transparent 100%)" }}
           />
 
           {/* Name badge */}
@@ -244,8 +244,8 @@ export default function Hero() {
             }}
           >
             <span style={{ color: "#d97706" }}>Jobson Varghese</span>
-            <span style={{ color: "rgba(214,190,140,0.4)", margin: "0 6px" }}>·</span>
-            <span style={{ color: "rgba(214,190,140,0.4)" }}>Full Stack Developer</span>
+            <span style={{ color: "rgb(var(--sand) / 0.4)", margin: "0 6px" }}>·</span>
+            <span style={{ color: "rgb(var(--sand) / 0.4)" }}>Full Stack Developer</span>
           </div>
         </div>
       </div>
@@ -253,7 +253,7 @@ export default function Hero() {
       {/* bottom gradient fade into next section */}
       <div
         className="pointer-events-none absolute bottom-0 left-0 right-0 h-40 z-30"
-        style={{ background: "linear-gradient(to bottom, transparent, #1c1917)" }}
+        style={{ background: "linear-gradient(to bottom, transparent, rgb(var(--page)))" }}
       />
 
       {/* bottom amber bleed — connects with Experience's top glow */}

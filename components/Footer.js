@@ -45,7 +45,7 @@ const socials = [
 
 export default function Footer() {
   return (
-    <footer id="footer" className="bg-[#1c1917] relative">
+    <footer id="footer" className="bg-page relative">
       {/* shared bg effects across whole footer */}
       <div className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] rounded-full bg-amber-700/10 blur-[130px]" />
       <div className="pointer-events-none absolute bottom-0 -left-40 w-[500px] h-[500px] rounded-full bg-amber-600/8 blur-[120px]" />
@@ -54,7 +54,7 @@ export default function Footer() {
       <svg className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.025]" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <pattern id="footer-grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#e7e5e4" strokeWidth="0.5" />
+            <path d="M 60 0 L 0 0 0 60" fill="none" className="stroke-stone-200" strokeWidth="0.5" />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#footer-grid)" />
@@ -73,7 +73,7 @@ export default function Footer() {
       </svg>
 
       {/* CTA section */}
-      <div className="relative px-6 sm:px-14 lg:px-24 pt-32 pb-28 border-b border-white/5">
+      <div className="relative px-6 sm:px-14 lg:px-24 pt-32 pb-28 border-b border-stone-50/5">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10">
           <div data-scroll="up">
             <p className="flex items-center gap-2 text-[11px] tracking-widest uppercase text-stone-600 mb-5">
@@ -104,7 +104,7 @@ export default function Footer() {
               href="mailto:jobson@email.com"
               className="inline-flex items-center gap-3 border border-amber-600/40 text-amber-600
                          text-[11px] tracking-widest uppercase px-8 py-4
-                         hover:bg-amber-600 hover:text-[#131110] hover:border-amber-600
+                         hover:bg-amber-600 hover:text-page hover:border-amber-600
                          transition-all duration-300 group"
             >
               Get in touch
@@ -200,8 +200,8 @@ export default function Footer() {
                   href={s.href}
                   target={s.href.startsWith("http") ? "_blank" : undefined}
                   rel="noreferrer"
-                  className="flex items-center gap-3 px-4 py-3 bg-[#1c1917]
-                             text-stone-600 hover:bg-[#1c1917] hover:text-stone-50
+                  className="flex items-center gap-3 px-4 py-3 bg-page
+                             text-stone-600 hover:bg-page hover:text-stone-50
                              transition-all duration-200 group"
                 >
                   <span className="text-stone-700 group-hover:text-amber-600 transition-colors">{s.icon}</span>
@@ -214,7 +214,7 @@ export default function Footer() {
         </div>
 
         {/* divider */}
-        <div className="h-px bg-white/5 mb-7" />
+        <div className="h-px bg-stone-50/5 mb-7" />
 
         {/* bottom bar */}
         <div data-scroll="up" data-scroll-delay="0.1" className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">

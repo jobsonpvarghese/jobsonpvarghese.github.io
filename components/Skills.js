@@ -57,9 +57,9 @@ const icons = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-40 bg-[#1c1917] relative">
+    <section id="skills" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-40 bg-page relative">
       {/* top border */}
-      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-white/5" />
+      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-stone-50/5" />
 
       {/* bg glows */}
       <div className="pointer-events-none absolute -top-32 -left-32 w-[600px] h-[600px] rounded-full bg-amber-700/10 blur-[120px]" />
@@ -69,7 +69,7 @@ export default function Skills() {
       <svg className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.025]" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <pattern id="skills-grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#e7e5e4" strokeWidth="0.5" />
+            <path d="M 60 0 L 0 0 0 60" fill="none" className="stroke-stone-200" strokeWidth="0.5" />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#skills-grid)" />
@@ -107,7 +107,7 @@ export default function Skills() {
         <div
           data-scroll="scale"
           data-scroll-delay="0.05"
-          className="group relative bg-[#221e1b] border border-stone-800 p-7 lg:p-8 overflow-hidden
+          className="group relative bg-surface border border-stone-800 p-7 lg:p-8 overflow-hidden
                      hover:border-amber-700/30 transition-all duration-500 lg:col-span-2 lg:row-span-2"
         >
           {/* amber left bar */}
@@ -116,7 +116,7 @@ export default function Skills() {
           <div className="absolute inset-0 bg-gradient-to-br from-amber-700/0 group-hover:from-amber-700/6 to-transparent transition-all duration-700" />
           {/* giant watermark */}
           <div className="absolute -right-6 -bottom-8 text-[160px] font-normal leading-none select-none pointer-events-none"
-            style={{ color: "rgba(255,255,255,0.025)" }}>
+            style={{ color: "rgb(var(--stone-50) / 0.025)" }}>
             {skills[0].number}
           </div>
 
@@ -162,8 +162,8 @@ export default function Skills() {
             key={skill.number}
             data-scroll="up"
             data-scroll-delay={`${(i + 1) * 0.08}`}
-            className="group relative bg-[#1c1917] border border-stone-800/70 p-6 overflow-hidden
-                       hover:bg-[#221e1b] hover:border-stone-700/80 transition-all duration-300"
+            className="group relative bg-page border border-stone-800/70 p-6 overflow-hidden
+                       hover:bg-surface hover:border-stone-700/80 transition-all duration-300"
           >
             {/* amber left bar */}
             <div className="absolute left-0 top-0 bottom-0 w-0 bg-amber-600 group-hover:w-0.5 transition-all duration-300" />
@@ -171,7 +171,7 @@ export default function Skills() {
             <div className="absolute inset-0 bg-gradient-to-br from-amber-700/0 group-hover:from-amber-700/4 to-transparent transition-all duration-500" />
             {/* watermark */}
             <div className="absolute right-3 bottom-3 text-[64px] font-normal leading-none select-none pointer-events-none"
-              style={{ color: "rgba(255,255,255,0.03)" }}>
+              style={{ color: "rgb(var(--stone-50) / 0.03)" }}>
               {skill.number}
             </div>
 

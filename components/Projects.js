@@ -59,9 +59,9 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-44 bg-[#1c1917] relative overflow-hidden">
+    <section id="projects" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-44 bg-page relative overflow-hidden">
       {/* top rule */}
-      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-white/5" />
+      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-stone-50/5" />
 
       {/* bg glows */}
       <div className="pointer-events-none absolute -top-40 -left-40 w-[700px] h-[700px] rounded-full bg-amber-700/10 blur-[140px]" />
@@ -72,7 +72,7 @@ export default function Projects() {
       <svg className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.022]" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <pattern id="projects-grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#e7e5e4" strokeWidth="0.5" />
+            <path d="M 60 0 L 0 0 0 60" fill="none" className="stroke-stone-200" strokeWidth="0.5" />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#projects-grid)" />
@@ -87,8 +87,8 @@ export default function Projects() {
       </svg>
       <svg className="pointer-events-none absolute bottom-16 left-6 opacity-[0.04] animate-[spin_80s_linear_infinite]"
         width="120" height="120" viewBox="0 0 120 120" fill="none">
-        <rect x="1" y="1" width="118" height="118" stroke="#e7e5e4" strokeWidth="0.75" strokeDasharray="4 8" />
-        <rect x="18" y="18" width="84" height="84" stroke="#e7e5e4" strokeWidth="0.5" strokeDasharray="2 8" />
+        <rect x="1" y="1" width="118" height="118" className="stroke-stone-200" strokeWidth="0.75" strokeDasharray="4 8" />
+        <rect x="18" y="18" width="84" height="84" className="stroke-stone-200" strokeWidth="0.5" strokeDasharray="2 8" />
       </svg>
 
       {/* heading */}
@@ -128,7 +128,7 @@ export default function Projects() {
             rel="noreferrer"
             data-scroll="up"
             data-scroll-delay="0.05"
-            className="group relative flex flex-col lg:flex-row mb-3 overflow-hidden cursor-pointer border border-stone-800/60 hover:border-amber-700/30 transition-all duration-500 bg-[#18140f]"
+            className="group relative flex flex-col lg:flex-row mb-3 overflow-hidden cursor-pointer border border-stone-800/60 hover:border-amber-700/30 transition-all duration-500 bg-card"
             style={{ minHeight: "clamp(320px, 44vw, 500px)" }}
           >
             {/* image — right half */}
@@ -140,9 +140,9 @@ export default function Projects() {
                 style={{ filter: "brightness(0.6) contrast(1.08) saturate(0.9)" }}
               />
               {/* left fade — desktop only */}
-              <div className="hidden lg:block absolute inset-y-0 left-0 w-2/5 bg-gradient-to-r from-[#18140f] to-transparent" />
+              <div className="hidden lg:block absolute inset-y-0 left-0 w-2/5 bg-gradient-to-r from-card to-transparent" />
               {/* bottom fade — mobile only */}
-              <div className="lg:hidden absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#18140f] to-transparent" />
+              <div className="lg:hidden absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-card to-transparent" />
             </div>
 
             {/* amber left border accent */}
@@ -163,7 +163,7 @@ export default function Projects() {
               <div className="my-8">
                 {/* big number */}
                 <div className="text-[90px] lg:text-[120px] font-normal leading-none select-none mb-1"
-                  style={{ color: "rgba(255,255,255,0.04)" }}>
+                  style={{ color: "rgb(var(--stone-50) / 0.04)" }}>
                   {p.number}
                 </div>
                 <p className="text-[11px] tracking-widest uppercase text-stone-600 mb-3">{p.subtitle}</p>
@@ -214,7 +214,7 @@ export default function Projects() {
             rel="noreferrer"
             data-scroll="up"
             data-scroll-delay={`${(i + 1) * 0.08}`}
-            className="group relative block overflow-hidden cursor-pointer border border-stone-800/40 hover:border-amber-700/25 transition-all duration-500"
+            className="dark group relative block overflow-hidden cursor-pointer border border-stone-800/40 hover:border-amber-700/25 transition-all duration-500"
             style={{ height: "clamp(240px, 28vw, 340px)" }}
           >
             {/* image */}

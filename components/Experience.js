@@ -5,7 +5,7 @@ const IconBriefcase = () => (
   </svg>
 )
 const IconBuilding = () => (
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#44403c" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" className="stroke-stone-700" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
     <rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 21V9M15 21V9"/>
   </svg>
 )
@@ -48,7 +48,7 @@ function JobCard({ job, firstPt }) {
 
 export default function Experience({ data }) {
   return (
-    <section id="experience" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-52 bg-[#1c1917] relative">
+    <section id="experience" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-52 bg-page relative">
       {/* bg: amber radial glow — top-left, extended upward to bleed into Hero */}
       <div className="pointer-events-none absolute -top-64 -left-32 w-[600px] h-[700px] rounded-full bg-amber-700/10 blur-[130px]" />
       <div className="pointer-events-none absolute -bottom-32 -right-32 w-[500px] h-[500px] rounded-full bg-amber-600/8 blur-[130px]" />

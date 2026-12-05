@@ -47,7 +47,7 @@ const itemStyle = {
     fontFamily: "'Cormorant Garamond', serif",
     fontSize: "13px",
     fontWeight: 300,
-    color: "rgba(232,223,200,0.07)",
+    color: "rgb(var(--cream) / 0.07)",
     letterSpacing: "0.04em"
   },
   mono: {
@@ -55,7 +55,7 @@ const itemStyle = {
     fontSize: "9px",
     letterSpacing: "0.16em",
     textTransform: "uppercase",
-    color: "rgba(214,190,140,0.06)"
+    color: "rgb(var(--sand) / 0.06)"
   },
   "serif-italic": { fontFamily: "'Cormorant Garamond', serif", fontSize: "13px", fontStyle: "italic", fontWeight: 300, color: "rgba(217,119,6,0.1)" },
   "mono-dim": {
@@ -63,10 +63,10 @@ const itemStyle = {
     fontSize: "9px",
     letterSpacing: "0.14em",
     textTransform: "uppercase",
-    color: "rgba(214,190,140,0.04)"
+    color: "rgb(var(--sand) / 0.04)"
   },
   "serif-italic-amber": { fontFamily: "'Cormorant Garamond', serif", fontSize: "13px", fontStyle: "italic", color: "rgba(217,119,6,0.08)" },
-  "serif-bold": { fontFamily: "'Cormorant Garamond', serif", fontSize: "13px", fontWeight: 600, color: "rgba(232,223,200,0.06)" }
+  "serif-bold": { fontFamily: "'Cormorant Garamond', serif", fontSize: "13px", fontWeight: 600, color: "rgb(var(--cream) / 0.06)" }
 }
 
 export default function Preloader({ onComplete }) {
@@ -104,7 +104,7 @@ export default function Preloader({ onComplete }) {
         position: "fixed",
         inset: 0,
         zIndex: 50,
-        background: "#1c1917",
+        background: "rgb(var(--page))",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -138,11 +138,11 @@ export default function Preloader({ onComplete }) {
           flexDirection: "column",
           alignItems: "center",
           padding: "32px 40px",
-          background: "rgba(17,16,9,0.75)",
+          background: "rgb(var(--page) / 0.75)",
           backdropFilter: "blur(12px)",
           WebkitBackdropFilter: "blur(12px)",
-          borderTop: "0.5px solid rgba(214,190,140,0.08)",
-          borderBottom: "0.5px solid rgba(214,190,140,0.08)",
+          borderTop: "0.5px solid rgb(var(--sand) / 0.08)",
+          borderBottom: "0.5px solid rgb(var(--sand) / 0.08)",
           minWidth: "200px"
         }}
       >
@@ -153,7 +153,7 @@ export default function Preloader({ onComplete }) {
             fontSize: "9px",
             letterSpacing: "0.28em",
             textTransform: "uppercase",
-            color: "rgba(214,190,140,0.3)",
+            color: "rgb(var(--sand) / 0.3)",
             marginBottom: "16px"
           }}
         >
@@ -167,7 +167,7 @@ export default function Preloader({ onComplete }) {
               fontFamily: "'Cormorant Garamond', serif",
               fontSize: "clamp(52px, 8vw, 72px)",
               fontWeight: 300,
-              color: "#e8dfc8",
+              color: "rgb(var(--cream))",
               letterSpacing: "-2px",
               display: "inline-block"
             }}
@@ -193,7 +193,7 @@ export default function Preloader({ onComplete }) {
           style={{
             width: "100px",
             height: "0.5px",
-            background: "rgba(214,190,140,0.1)",
+            background: "rgb(var(--sand) / 0.1)",
             position: "relative",
             marginBottom: "16px"
           }}
@@ -232,7 +232,7 @@ export default function Preloader({ onComplete }) {
             fontSize: "13px",
             fontStyle: "italic",
             fontWeight: 300,
-            color: "rgba(214,190,140,0.35)",
+            color: "rgb(var(--sand) / 0.35)",
             letterSpacing: "0.06em"
           }}
         >
@@ -259,8 +259,8 @@ function Column({ items, direction, speed, borderRight, borderLeft }) {
         bottom: 0,
         width: "50%",
         overflow: "hidden",
-        ...(borderRight ? { right: "50%", borderRight: "0.5px solid rgba(214,190,140,0.05)" } : {}),
-        ...(borderLeft ? { left: "50%", borderLeft: "0.5px solid rgba(214,190,140,0.05)" } : {})
+        ...(borderRight ? { right: "50%", borderRight: "0.5px solid rgb(var(--sand) / 0.05)" } : {}),
+        ...(borderLeft ? { left: "50%", borderLeft: "0.5px solid rgb(var(--sand) / 0.05)" } : {})
       }}
     >
       <div
@@ -286,7 +286,7 @@ function Column({ items, direction, speed, borderRight, borderLeft }) {
             key={i}
             style={{
               padding: "18px 28px",
-              borderBottom: "0.5px solid rgba(214,190,140,0.04)",
+              borderBottom: "0.5px solid rgb(var(--sand) / 0.04)",
               whiteSpace: "nowrap",
               ...itemStyle[item.style]
             }}

@@ -1,14 +1,15 @@
 "use client"
 import { useState, useEffect } from "react"
+import ThemeToggle from "./ThemeToggle"
 
 const links = [
   { label: "Home", href: "#hero" },
   // { label: "Education", href: "#education" },
-  { label: "Experience", href: "#experience" },
-  { label: "Skills", href: "#skills" },
+  // { label: "Experience", href: "#experience" },
+  // { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
-  { label: "Certifications", href: "#certifications" },
-  { label: "Contact", href: "#footer" }
+  { label: "Certifications", href: "#certifications" }
+  // { label: "Contact", href: "#footer" }
 ]
 
 export default function Navbar() {
@@ -27,14 +28,14 @@ export default function Navbar() {
   return (
     <div className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4 pointer-events-none">
       <nav
-        className={`pointer-events-auto w-full max-w-3xl rounded-[20px] border transition-all duration-500
+        className={`pointer-events-auto w-full md:w-auto max-w-3xl rounded-[20px] border transition-all duration-500
           ${
             scrolled
-              ? "bg-[#1c1917]/90 border-stone-700/60 shadow-[0_8px_32px_rgba(0,0,0,0.5)] backdrop-blur-md"
-              : "bg-[#1c1917]/60 border-stone-800/40 shadow-[0_4px_20px_rgba(0,0,0,0.3)] backdrop-blur-sm"
+              ? "bg-page/90 border-stone-700/60 shadow-[0_8px_32px_rgba(0,0,0,0.5)] backdrop-blur-md"
+              : "bg-page/60 border-stone-800/40 shadow-[0_4px_20px_rgba(0,0,0,0.3)] backdrop-blur-sm"
           }`}
       >
-        <div className="flex items-center justify-between px-5 py-3">
+        <div className="flex items-center justify-between gap-6 px-5 py-3">
           {/* Brand */}
           <a
             href="#hero"
@@ -51,7 +52,7 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 className="text-[10px] tracking-[0.18em] uppercase text-stone-500 hover:text-stone-100
-                           px-3 py-1.5 rounded-lg hover:bg-white/5 transition-all duration-200"
+                           px-3 py-1.5 rounded-lg hover:bg-stone-50/5 transition-all duration-200"
                 style={{ fontFamily: "'Raleway', sans-serif" }}
               >
                 {link.label}
@@ -59,28 +60,34 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* CTA — desktop */}
-          <a
-            href="mailto:jobsonvarghese1@email.com"
-            className="hidden md:inline-flex items-center gap-2 text-[10px] tracking-[0.18em] uppercase
+          {/* Theme toggle + CTA — desktop */}
+          <div className="hidden md:flex items-center gap-2">
+            <ThemeToggle />
+            <a
+              href="mailto:jobsonvarghese1@email.com"
+              className="hidden md:inline-flex items-center gap-2 text-[10px] tracking-[0.18em] uppercase
                        text-amber-600 border border-amber-600/30 px-4 py-1.5 rounded-lg
-                       hover:bg-amber-600 hover:text-[#1c1917] hover:border-amber-600
+                       hover:bg-amber-600 hover:text-page hover:border-amber-600
                        transition-all duration-200"
-            style={{ fontFamily: "'Raleway', sans-serif" }}
-          >
-            Hire me
-          </a>
+              style={{ fontFamily: "'Raleway', sans-serif" }}
+            >
+              Hire me
+            </a>
+          </div>
 
-          {/* Hamburger — mobile */}
-          <button
-            className="md:hidden flex flex-col gap-[5px] p-1.5 rounded-lg hover:bg-white/5 transition-colors"
-            onClick={() => setOpen(v => !v)}
-            aria-label="Toggle menu"
-          >
-            <span className={`block w-5 h-px bg-stone-400 transition-all duration-300 ${open ? "rotate-45 translate-y-[6px]" : ""}`} />
-            <span className={`block w-5 h-px bg-stone-400 transition-all duration-300 ${open ? "opacity-0" : ""}`} />
-            <span className={`block w-5 h-px bg-stone-400 transition-all duration-300 ${open ? "-rotate-45 -translate-y-[6px]" : ""}`} />
-          </button>
+          {/* Theme toggle + hamburger — mobile */}
+          <div className="md:hidden flex items-center gap-1">
+            <ThemeToggle />
+            <button
+              className="md:hidden flex flex-col gap-[5px] p-1.5 rounded-lg hover:bg-stone-50/5 transition-colors"
+              onClick={() => setOpen(v => !v)}
+              aria-label="Toggle menu"
+            >
+              <span className={`block w-5 h-px bg-stone-400 transition-all duration-300 ${open ? "rotate-45 translate-y-[6px]" : ""}`} />
+              <span className={`block w-5 h-px bg-stone-400 transition-all duration-300 ${open ? "opacity-0" : ""}`} />
+              <span className={`block w-5 h-px bg-stone-400 transition-all duration-300 ${open ? "-rotate-45 -translate-y-[6px]" : ""}`} />
+            </button>
+          </div>
         </div>
 
         {/* Mobile menu */}
@@ -95,7 +102,7 @@ export default function Navbar() {
                 href={link.href}
                 onClick={handleLink}
                 className="text-[11px] tracking-[0.18em] uppercase text-stone-500 hover:text-stone-100
-                           px-3 py-2.5 rounded-lg hover:bg-white/5 transition-all duration-200"
+                           px-3 py-2.5 rounded-lg hover:bg-stone-50/5 transition-all duration-200"
                 style={{ fontFamily: "'Raleway', sans-serif" }}
               >
                 {link.label}
@@ -105,7 +112,7 @@ export default function Navbar() {
               href="mailto:jobson@email.com"
               onClick={handleLink}
               className="mt-2 text-[11px] tracking-[0.18em] uppercase text-amber-600 border border-amber-600/30
-                         px-3 py-2.5 rounded-lg hover:bg-amber-600 hover:text-[#1c1917] hover:border-amber-600
+                         px-3 py-2.5 rounded-lg hover:bg-amber-600 hover:text-page hover:border-amber-600
                          transition-all duration-200 text-center"
               style={{ fontFamily: "'Raleway', sans-serif" }}
             >

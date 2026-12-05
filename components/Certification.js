@@ -20,8 +20,8 @@ const certs = [
 
 export default function Certifications() {
   return (
-    <section id="certifications" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-44 bg-[#1c1917] relative">
-      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-white/5" />
+    <section id="certifications" className="px-6 sm:px-14 lg:px-24 py-28 lg:py-44 bg-page relative">
+      <div className="absolute top-0 left-6 sm:left-10 lg:left-14 right-6 sm:right-10 lg:right-14 h-px bg-stone-50/5" />
 
       {/* bg: amber radial glow — top-right */}
       <div className="pointer-events-none absolute -top-32 -right-32 w-[600px] h-[600px] rounded-full bg-amber-700/10 blur-[120px]" />
@@ -34,7 +34,7 @@ export default function Certifications() {
       <svg className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.03]" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <pattern id="cert-grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
-            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#e7e5e4" strokeWidth="0.5" />
+            <path d="M 60 0 L 0 0 0 60" fill="none" className="stroke-stone-200" strokeWidth="0.5" />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#cert-grid)" />
@@ -65,9 +65,9 @@ export default function Certifications() {
               key={i}
               data-scroll="up"
               data-scroll-delay={`${i * 0.1}`}
-              className="bg-[#1c1917] px-6 py-5 flex items-center justify-between gap-4
+              className="bg-page px-6 py-5 flex items-center justify-between gap-4
                          group relative overflow-hidden cursor-pointer
-                         hover:bg-[#221e1b] transition-colors duration-300"
+                         hover:bg-surface transition-colors duration-300"
             >
               {/* amber left bar */}
               <div className="absolute left-0 top-0 bottom-0 w-0 bg-amber-600 group-hover:w-0.5 transition-all duration-300" />

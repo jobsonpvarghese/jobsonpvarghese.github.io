@@ -23,7 +23,15 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${fraunces.variable} ${raleway.variable}`} suppressHydrationWarning>
-      <body className="bg-[#1c1917] text-gray-900">
+      <head>
+        {/* apply saved theme before paint to avoid a flash; light is the default */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}`
+          }}
+        />
+      </head>
+      <body className="bg-page text-gray-900">
         <ScrollObserver />
         {children}
       </body>

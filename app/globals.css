@@ -2,9 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ── Theme tokens (RGB triples) — light is the default, .dark swaps them ── */
+:root {
+  color-scheme: light;
+  --page: 250 247 242;
+  --surface: 243 238 230;
+  --surface-2: 237 231 220;
+  --card: 245 240 232;
+  --cream: 28 25 23;     /* hero headline / strong text */
+  --sand: 120 90 40;     /* warm muted text & hairlines */
+  --stone-50: 28 25 23;
+  --stone-100: 41 37 36;
+  --stone-200: 68 64 60;
+  --stone-300: 68 64 60;
+  --stone-400: 87 83 78;
+  --stone-500: 105 99 94;
+  --stone-600: 120 113 108;
+  --stone-700: 168 162 158;
+  --stone-800: 214 211 209;
+  --stone-900: 231 229 228;
+  --stone-950: 245 245 244;
+}
+
+.dark {
+  color-scheme: dark;
+  --page: 28 25 23;
+  --surface: 34 30 27;
+  --surface-2: 38 33 29;
+  --card: 24 20 15;
+  --cream: 232 223 200;
+  --sand: 214 190 140;
+  --stone-50: 250 250 249;
+  --stone-100: 245 245 244;
+  --stone-200: 231 229 228;
+  --stone-300: 214 211 209;
+  --stone-400: 168 162 158;
+  --stone-500: 120 113 108;
+  --stone-600: 87 83 78;
+  --stone-700: 68 64 60;
+  --stone-800: 41 37 36;
+  --stone-900: 28 25 23;
+  --stone-950: 12 10 9;
+}
+
 body {
-  background-color: #1c1917;
+  background-color: rgb(var(--page));
   color: #333;
+  transition: background-color 0.4s ease;
   scroll-behavior: smooth;
   font-family: var(--font-raleway), sans-serif;
 }
